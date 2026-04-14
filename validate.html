@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Validation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="validation-page">
+    <div class="validation-container glass-card">
+        <div class="logo">
+            <i data-lucide="check-circle" class="text-green header-icon"></i>
+        </div>
+        <h1>Product Validation</h1>
+        <div id="validationResult" class="validation-result loading">
+            <div class="spinner"></div>
+            <p>Verifying authenticity...</p>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+    <script src="validate.js"></script>
+</body>
+</html>
